@@ -1,0 +1,3 @@
+# Swarm Mind - Spawned Agents Directory
+# Each agent gets its own subdirectory with agent.py and config.json
+# Agent naming convention: {role}_{type}_{uuid}

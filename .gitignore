@@ -1,0 +1,29 @@
+# Environment
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Docker volumes
+mysql_data/
+
+# Spawned agents
+agents/*/
+!agents/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
